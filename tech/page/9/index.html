@@ -65,7 +65,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"www.jiasun.top","root":"/","version":"1.9.5-a","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":4},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"n227FxNJCTncCeI3DrGx7MnC-gzGzoHsz","app_key":"ljkRZDiTtVmjn5mpaQmpFqgv","server_url":"https://n227fxnj.lc-cn-n1-shared.com","path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"www.jiasun.top","root":"/","version":"1.9.5-a","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":4},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -100,8 +100,6 @@
 
   
 
-  
-    
   
 
 
@@ -297,6 +295,32 @@
   <div class="row mx-auto index-card">
     
     
+    <article class="col-12 col-md-12 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/blog/%E6%95%B0%E7%BB%84%E4%B8%8E%E6%8C%87%E9%92%88%E5%AE%9E%E9%AA%8C.html" target="_blank">
+          数组与指针实验
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E6%95%B0%E7%BB%84%E4%B8%8E%E6%8C%87%E9%92%88%E5%AE%9E%E9%AA%8C.html" target="_blank">
+        <div>
+          指针与数组实验先简单看一下以下c代码 123456789101112#include &lt;stdio.h&gt;#include &lt;stdlib.h&gt;int main() &#123;  char array[10];  array[0] = 0x56;  array[1] = 0x78;  array[9] = 0x12;  char *p = (char *)malloc
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+        
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
       <div class="col-12 col-md-4 m-auto index-img">
         <a href="/blog/%E5%86%85%E6%A0%B8%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95.html" target="_blank">
           <img src="https://jiasun-blog.oss-cn-hangzhou.aliyuncs.com/blog/202312181630686.webp" srcset="/img/loading.gif" lazyload alt="内核驱动开发记录">
@@ -355,58 +379,6 @@
   <div class="row mx-auto index-card">
     
     
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/blog/%E6%95%B0%E7%BB%84%E4%B8%8E%E6%8C%87%E9%92%88%E5%AE%9E%E9%AA%8C.html" target="_blank">
-          数组与指针实验
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E6%95%B0%E7%BB%84%E4%B8%8E%E6%8C%87%E9%92%88%E5%AE%9E%E9%AA%8C.html" target="_blank">
-        <div>
-          指针与数组实验先简单看一下以下c代码 123456789101112#include &lt;stdio.h&gt;#include &lt;stdlib.h&gt;int main() &#123;  char array[10];  array[0] = 0x56;  array[1] = 0x78;  array[9] = 0x12;  char *p = (char *)malloc
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-        
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E4%BB%A3%E7%A0%81%E5%90%88%E9%9B%86.html" target="_blank">
-          王道考研机试指南代码合集
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E4%BB%A3%E7%A0%81%E5%90%88%E9%9B%86.html" target="_blank">
-        <div>
-          算法专栏（按时间排序）王道考研机试指南代码合集王道考研机试指南重写算法分析上机作业leetcode记录leetcode记录2牛客网刷题记录与企业机试记录 王道考研机试指南代码合集github链接  王道考研机试指南的代码合集，附有一些笔记和感悟 文件夹中包括机试指南的pdf，笔记部分，和代码对应题目的列表 如发现任何问题欢迎在下面留言  更新：  最短路题中可能有重边，输入数据时需额外判断
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-        
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
       <div class="col-12 col-md-4 m-auto index-img">
         <a href="/blog/%E5%AE%9E%E4%B9%A0%E6%9C%BA%E8%AF%95%E4%BB%A3%E7%A0%81%E8%AE%B0%E5%BD%95.html" target="_blank">
           <img src="https://jiasun-blog.oss-cn-hangzhou.aliyuncs.com/blog/202311020930718.png" srcset="/img/loading.gif" lazyload alt="实习机试代码记录">
@@ -442,15 +414,15 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E9%83%A8%E7%BD%B2%E7%AE%80%E5%8D%95socket%E7%A8%8B%E5%BA%8F.html" target="_blank">
-          服务器上部署简单socket程序
+        <a href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E4%BB%A3%E7%A0%81%E5%90%88%E9%9B%86.html" target="_blank">
+          王道考研机试指南代码合集
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E9%83%A8%E7%BD%B2%E7%AE%80%E5%8D%95socket%E7%A8%8B%E5%BA%8F.html" target="_blank">
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E4%BB%A3%E7%A0%81%E5%90%88%E9%9B%86.html" target="_blank">
         <div>
-          目的将该博客中的服务器代码放到云服务器上运行，并用本地计算机运行客户端程序进行访问博客链接 尝试使用xshell登录云服务器，vim server.c 编辑代码vim 基本操作按 i  进入 insert模式，开始编辑保存退出：esc + : + x + enter不保存退出： esc + : + q  + ! + enter 由于代码已经写好了，故直接复制粘贴，但vim粘贴时默认缩进，导致
+          算法专栏（按时间排序）王道考研机试指南代码合集王道考研机试指南重写算法分析上机作业leetcode记录leetcode记录2牛客网刷题记录与企业机试记录 王道考研机试指南代码合集github链接  王道考研机试指南的代码合集，附有一些笔记和感悟 文件夹中包括机试指南的pdf，笔记部分，和代码对应题目的列表 如发现任何问题欢迎在下面留言  更新：  最短路题中可能有重边，输入数据时需额外判断
         </div>
       </a>
 
@@ -494,32 +466,6 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E9%87%8D%E5%86%99.html" target="_blank">
-          王道考研机试指南重写
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E9%87%8D%E5%86%99.html" target="_blank">
-        <div>
-          算法专栏（按时间排序）王道考研机试指南代码合集王道考研机试指南重写算法分析上机作业leetcode记录leetcode记录2牛客网刷题记录与企业机试记录 前言几年前为了应付有些学校的机试，大概刷了一遍《王道考研机试指南》这本书里的代码王道考研机试指南代码合集。几年过去了想重新刷一遍，加强一下算法能力，同时也熟悉c++的新特性。以下代码不注重算法性能，而是尽可能使用一些新特性并保持代码规范（
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-        
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
         <a href="/blog/%E9%80%9A%E8%BF%87VSCode%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6%E5%A4%B9%E8%87%B3github.html" target="_blank">
           通过VSCode上传文件夹至github
         </a>
@@ -546,6 +492,32 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
+        <a href="/blog/%E9%A9%B1%E5%8A%A8%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95.html" target="_blank">
+          驱动虚拟环境搭建记录
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E9%A9%B1%E5%8A%A8%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95.html" target="_blank">
+        <div>
+          由于驱动开发没有设备，想使用VMware的虚拟设备进行开发。将NVMe驱动卸载，然后将固态硬盘ID绑定到编写的驱动上。以下记录该虚拟环境搭建时遇到的问题。由于要求的内核版本是4.19，故基本的思路是使用deb包先将内核版本降到4，而后使用源码编译将内核切换成4.19。内核版本切换记录 在华为镜像站中下载Ubuntu镜像，第一次我下载的是Ubuntu22，其版本太高，使得我安装deb包时就出现
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+        
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+    <article class="col-12 col-md-12 mx-auto index-info">
+      <h2 class="index-header">
+        
         <a href="/blog/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90%E4%B8%8A%E6%9C%BA%E4%BD%9C%E4%B8%9A.html" target="_blank">
           算法分析上机作业
         </a>
@@ -555,6 +527,32 @@
       <a class="index-excerpt index-excerpt__noimg" href="/blog/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90%E4%B8%8A%E6%9C%BA%E4%BD%9C%E4%B8%9A.html" target="_blank">
         <div>
           源码最接近S的中位数的n&#x2F;4个元素 给定由n个数组成的集合S，从中找出最接近S的中位数的n&#x2F;4个元素。请设计一个最坏情况下时间复杂度为O(n)的算法。  算法实现代码 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+        
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+    <article class="col-12 col-md-12 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E9%87%8D%E5%86%99.html" target="_blank">
+          王道考研机试指南重写
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E7%8E%8B%E9%81%93%E8%80%83%E7%A0%94%E6%9C%BA%E8%AF%95%E6%8C%87%E5%8D%97%E9%87%8D%E5%86%99.html" target="_blank">
+        <div>
+          算法专栏（按时间排序）王道考研机试指南代码合集王道考研机试指南重写算法分析上机作业leetcode记录leetcode记录2牛客网刷题记录与企业机试记录 前言几年前为了应付有些学校的机试，大概刷了一遍《王道考研机试指南》这本书里的代码王道考研机试指南代码合集。几年过去了想重新刷一遍，加强一下算法能力，同时也熟悉c++的新特性。以下代码不注重算法性能，而是尽可能使用一些新特性并保持代码规范（
         </div>
       </a>
 
@@ -629,23 +627,6 @@
   
 
   
-    
-      <span id="leancloud-site-pv-container" style="display: none">
-        总访问量 
-        <span id="leancloud-site-pv"></span>
-         次
-      </span>
-    
-    
-      <span id="leancloud-site-uv-container" style="display: none">
-        总访客数 
-        <span id="leancloud-site-uv"></span>
-         人
-      </span>
-    
-    
-
-  
 </div>
 
   
@@ -700,8 +681,6 @@
 
 
 
-  <script defer src="/js/leancloud.js" ></script>
-
   <script  src="/js/local-search.js" ></script>
 
 
@@ -718,6 +697,14 @@
 
 
   
+
+
+  <script>
+    window.WALINE_STATS_CONFIG = {"serverURL":"https://120.55.3.137","lang":"zh-CN","sitePvPath":"/__site_pv__","pvFormat":"总访问量 {} 次","enableSitePv":true,"enablePageViews":true,"ignoreLocal":true};
+  </script>
+  <script defer src="/js/waline-stats.js"></script>
+
+
 
   <noscript>
     <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>

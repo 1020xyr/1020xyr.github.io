@@ -65,7 +65,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"www.jiasun.top","root":"/","version":"1.9.5-a","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":4},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"n227FxNJCTncCeI3DrGx7MnC-gzGzoHsz","app_key":"ljkRZDiTtVmjn5mpaQmpFqgv","server_url":"https://n227fxnj.lc-cn-n1-shared.com","path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"www.jiasun.top","root":"/","version":"1.9.5-a","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":4},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -100,8 +100,6 @@
 
   
 
-  
-    
   
 
 
@@ -297,18 +295,24 @@
   <div class="row mx-auto index-card">
     
     
-    <article class="col-12 col-md-12 mx-auto index-info">
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/blog/leveldb%E8%87%AA%E5%AE%9A%E4%B9%89env.html" target="_blank">
+          <img src="https://img-blog.csdnimg.cn/3107463f4f7a429b9ae1ecc36c764762.png" srcset="/img/loading.gif" lazyload alt="leveldb自定义env">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/leveldb%E7%AC%AC%E4%BA%8C%E5%B9%95%20%E4%BB%A3%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0.html" target="_blank">
-          leveldb第二幕 代码阅读笔记
+        <a href="/blog/leveldb%E8%87%AA%E5%AE%9A%E4%B9%89env.html" target="_blank">
+          leveldb自定义env
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/leveldb%E7%AC%AC%E4%BA%8C%E5%B9%95%20%E4%BB%A3%E7%A0%81%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0.html" target="_blank">
+      <a class="index-excerpt " href="/blog/leveldb%E8%87%AA%E5%AE%9A%E4%B9%89env.html" target="_blank">
         <div>
-          仅做个人记录 简单的Write路径1 静态库与测试程序以Debug模式生成静态库 12345mkdir -p build_dbg &amp;&amp; cd build_dbgcmake -DCMAKE_BUILD_TYPE=Debug .. &amp;&amp; cmake --build .cp libleveldb.a  libleveldb_dbg.amv libleveldb_d
+          由于项目需求，需要自定义LevelDB的env，也就是以块接口实现env中各个文件接口，在网上没找到类似的代码，就打算自己参照util&#x2F;env_posix.cc实现一个简单的demo，等到功能实现差不多的时候，却发现leveldb有一个类似功能的代码helpers&#x2F;memenv&#x2F;memenv.cc，且各方面都写的比我好，故这篇博客主要记录实现过程中遇到的问题
         </div>
       </a>
 
@@ -341,32 +345,6 @@
       <a class="index-excerpt " href="/blog/linux%20UIO%E9%A9%B1%E5%8A%A8%E5%AE%9E%E8%B7%B5.html" target="_blank">
         <div>
           环境搭建Ubuntu20地址虚拟机安装与配置见博客开头：驱动虚拟环境搭建记录 一直以为用镜像直接安装的Ubuntu没有内核源码，不能用来编译驱动，只能由源码编译内核后切换内核才能进行驱动的编译，没想到一安装完就可以编译了，错误的印象。用hello world测试环境是否搭建成功 12345678910111213141516171819#include &lt;linux/init.h
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-        
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/blog/leetcode%E8%AE%B0%E5%BD%952.html" target="_blank">
-          leetcode记录2
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/leetcode%E8%AE%B0%E5%BD%952.html" target="_blank">
-        <div>
-          推荐博客五大常用算法：分治、动态规划、贪心、回溯和分支界定刷题时注意边界条件&#x2F;特殊条件的处理leetcode记录1 树的子结构输入两棵二叉树A和B，判断B是不是A的子结构。(约定空树不是任意一个树的子结构) B是A的子结构， 即 A中有出现和B相同的结构和节点值。 思路： 由于是树相关的题目，故大致思路就是使用递归解决，也意识到需要借助辅助函数实现，但一直无法确定辅助函数的写法与用
         </div>
       </a>
 
@@ -436,15 +414,47 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/mit6.824%202022%20lab2.html" target="_blank">
-          mit6.824 2022 lab2
+        <a href="/blog/leetcode%E8%AE%B0%E5%BD%95.html" target="_blank">
+          leetcode记录
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/mit6.824%202022%20lab2.html" target="_blank">
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/leetcode%E8%AE%B0%E5%BD%95.html" target="_blank">
         <div>
-          汇总博客：MIT6.824 2022 Raftleader election不论是访问还是修改Raft可变类成员，都需要加锁 1234567rf.mu.Lock()if rf.state != Leader &#123;	rf.mu.Unlock()	return&#125;args := AppendEntriesArgs&#123;Term: rf.currentTerm, Leade
+          推荐博客五大常用算法：分治、动态规划、贪心、回溯和分支界定&#x3D;&#x3D;刷题时注意边界条件&#x2F;特殊条件的处理&#x3D;&#x3D; 代码复制粘贴太多了，编辑起来很卡，再开一个博客：leetcode记录2 合并 K 个升序链表给你一个链表数组，每个链表都已经按升序排列。请你将所有链表合并到一个升序链表中，返回合并后的链表。 思路：简单的合并链表，刚开始的思路是每次循环找到最
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+        
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/blog/mit6.824%202022.html" target="_blank">
+          <img src="https://img-blog.csdnimg.cn/672d2b65e53b4b7c977af40e722b0a4f.jpeg" srcset="/img/loading.gif" lazyload alt="mit6.824 2022">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/blog/mit6.824%202022.html" target="_blank">
+          mit6.824 2022
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/blog/mit6.824%202022.html" target="_blank">
+        <div>
+          写在前面两年前写过一次6.824，一直卡在2c没过去，就放弃了。当时只看了A Tour of GO，对GO也不怎么熟悉，现在看了一遍《Go程序设计语言》后再写一遍这些实验，锻炼一下GO语言能力。这篇博客只是简单记录一些实验过程中遇到的问题与收获，并不具备太多参考性。lab地址：6.824: Distributed Systems 优秀的博客&#x2F;链接推荐：如何的才能更好地学习 MIT6
         </div>
       </a>
 
@@ -511,24 +521,18 @@
   <div class="row mx-auto index-card">
     
     
-      <div class="col-12 col-md-4 m-auto index-img">
-        <a href="/blog/mit6.824%202022.html" target="_blank">
-          <img src="https://img-blog.csdnimg.cn/672d2b65e53b4b7c977af40e722b0a4f.jpeg" srcset="/img/loading.gif" lazyload alt="mit6.824 2022">
-        </a>
-      </div>
-    
-    <article class="col-12 col-md-8 mx-auto index-info">
+    <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/mit6.824%202022.html" target="_blank">
-          mit6.824 2022
+        <a href="/blog/python%E5%AE%89%E8%A3%85%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93%E7%9A%84%E6%96%B9%E6%B3%95.html" target="_blank">
+          python安装第三方库的方法
         </a>
       </h2>
 
       
-      <a class="index-excerpt " href="/blog/mit6.824%202022.html" target="_blank">
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/python%E5%AE%89%E8%A3%85%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93%E7%9A%84%E6%96%B9%E6%B3%95.html" target="_blank">
         <div>
-          写在前面两年前写过一次6.824，一直卡在2c没过去，就放弃了。当时只看了A Tour of GO，对GO也不怎么熟悉，现在看了一遍《Go程序设计语言》后再写一遍这些实验，锻炼一下GO语言能力。这篇博客只是简单记录一些实验过程中遇到的问题与收获，并不具备太多参考性。lab地址：6.824: Distributed Systems 优秀的博客&#x2F;链接推荐：如何的才能更好地学习 MIT6
+          python安装第三方库的方法分为两种 pip 直接安装直接在命令行中执行pip install + 第三方库名 大部分库都可以使用这种方法，但有一些库由于各种各样的原因，用pip install直接下载总是失败这时候我们应该采取第二种方式 下载whl文件，而后用pip安装whl文件tip：如果不知道需要第三方库的哪个版本whl文件，可以先使用pip install + 第三方库名，确定wh
         </div>
       </a>
 
@@ -546,15 +550,15 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/python%E5%AE%89%E8%A3%85%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93%E7%9A%84%E6%96%B9%E6%B3%95.html" target="_blank">
-          python安装第三方库的方法
+        <a href="/blog/mit6.824%202022%20lab2.html" target="_blank">
+          mit6.824 2022 lab2
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/python%E5%AE%89%E8%A3%85%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BA%93%E7%9A%84%E6%96%B9%E6%B3%95.html" target="_blank">
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/mit6.824%202022%20lab2.html" target="_blank">
         <div>
-          python安装第三方库的方法分为两种 pip 直接安装直接在命令行中执行pip install + 第三方库名 大部分库都可以使用这种方法，但有一些库由于各种各样的原因，用pip install直接下载总是失败这时候我们应该采取第二种方式 下载whl文件，而后用pip安装whl文件tip：如果不知道需要第三方库的哪个版本whl文件，可以先使用pip install + 第三方库名，确定wh
+          汇总博客：MIT6.824 2022 Raftleader election不论是访问还是修改Raft可变类成员，都需要加锁 1234567rf.mu.Lock()if rf.state != Leader &#123;	rf.mu.Unlock()	return&#125;args := AppendEntriesArgs&#123;Term: rf.currentTerm, Leade
         </div>
       </a>
 
@@ -629,23 +633,6 @@
   
 
   
-    
-      <span id="leancloud-site-pv-container" style="display: none">
-        总访问量 
-        <span id="leancloud-site-pv"></span>
-         次
-      </span>
-    
-    
-      <span id="leancloud-site-uv-container" style="display: none">
-        总访客数 
-        <span id="leancloud-site-uv"></span>
-         人
-      </span>
-    
-    
-
-  
 </div>
 
   
@@ -700,8 +687,6 @@
 
 
 
-  <script defer src="/js/leancloud.js" ></script>
-
   <script  src="/js/local-search.js" ></script>
 
 
@@ -718,6 +703,14 @@
 
 
   
+
+
+  <script>
+    window.WALINE_STATS_CONFIG = {"serverURL":"https://120.55.3.137","lang":"zh-CN","sitePvPath":"/__site_pv__","pvFormat":"总访问量 {} 次","enableSitePv":true,"enablePageViews":true,"ignoreLocal":true};
+  </script>
+  <script defer src="/js/waline-stats.js"></script>
+
+
 
   <noscript>
     <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>

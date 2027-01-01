@@ -65,7 +65,7 @@
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"www.jiasun.top","root":"/","version":"1.9.5-a","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":4},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":"n227FxNJCTncCeI3DrGx7MnC-gzGzoHsz","app_key":"ljkRZDiTtVmjn5mpaQmpFqgv","server_url":"https://n227fxnj.lc-cn-n1-shared.com","path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"www.jiasun.top","root":"/","version":"1.9.5-a","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":4},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":true}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -100,8 +100,6 @@
 
   
 
-  
-    
   
 
 
@@ -297,18 +295,24 @@
   <div class="row mx-auto index-card">
     
     
-    <article class="col-12 col-md-12 mx-auto index-info">
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/blog/%E3%80%8AGo%E8%AF%AD%E8%A8%80%E5%B9%B6%E5%8F%91%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html" target="_blank">
+          <img src="https://img-blog.csdnimg.cn/72e6d9806af948718d356d0701efa18d.jpeg" srcset="/img/loading.gif" lazyload alt="《Go语言并发之道》读书笔记">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/%E5%80%92%E9%9C%89%E7%9A%84python%E4%BD%BF%E7%94%A8%E7%BB%8F%E5%8E%86.html" target="_blank">
-          倒霉的python使用经历
+        <a href="/blog/%E3%80%8AGo%E8%AF%AD%E8%A8%80%E5%B9%B6%E5%8F%91%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html" target="_blank">
+          《Go语言并发之道》读书笔记
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%80%92%E9%9C%89%E7%9A%84python%E4%BD%BF%E7%94%A8%E7%BB%8F%E5%8E%86.html" target="_blank">
+      <a class="index-excerpt " href="/blog/%E3%80%8AGo%E8%AF%AD%E8%A8%80%E5%B9%B6%E5%8F%91%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html" target="_blank">
         <div>
-          倒霉的python使用经历由于需要用蚁群算法解决旅行商问题，故打算下载python，jupyter notebook，和scikit-opt库（文档）。刚开始直接在python官网下载3.10版本的python。刚开始pip出现了ValueError: check_hostname requires server_hostname错误，关闭了代理后问题解决。将pip换成国内源。 123456
+          由于不怎么熟悉GO，只做简单的摘录，敲敲示例代码 鸭子类型：当看到一只鸟走起来像鸭子、游泳起来像鸭子、叫起来也像鸭子，那么这只鸟就可以被称为鸭子。面试扣分点：什么是鸭子类型 Go-FAQ 翻译 | SeekerGo interface &amp; struct 接口与结构体Go: break label与goto label的区别Go语言interface详解go结构体和结构体指针的应用，
         </div>
       </a>
 
@@ -349,6 +353,32 @@
   <div class="row mx-auto index-card">
     
     
+    <article class="col-12 col-md-12 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/blog/%E5%86%85%E6%A0%B8%E7%89%88%E6%9C%AC%E5%88%87%E6%8D%A2%E8%AE%B0%E5%BD%95.html" target="_blank">
+          内核版本切换记录
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%86%85%E6%A0%B8%E7%89%88%E6%9C%AC%E5%88%87%E6%8D%A2%E8%AE%B0%E5%BD%95.html" target="_blank">
+        <div>
+          由于需要切换内核版本（4.19）并使用相应版本源代码编译内核模块，故在当前版本（5.10.3）下尝试编译内核，参考博客如何编译 Linux 内核下载源代码进行编译，但当前版本过高，复制当前版本的config文件后make总是会出现一系列奇怪的错误，这可能是有些内核选项只适用于当前版本，而低版本不适用，故高版本的配置文件是不可用的。 1cp /boot/config-$(uname -r) .
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+        
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
       <div class="col-12 col-md-4 m-auto index-img">
         <a href="/blog/%E3%80%8Ac%E4%B8%93%E5%AE%B6%E7%BC%96%E7%A8%8B%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html" target="_blank">
           <img src="https://img-blog.csdnimg.cn/722ff174ad794bfd96d0e2cc63b59769.jpeg" srcset="/img/loading.gif" lazyload alt="《c专家编程》读书笔记">
@@ -367,32 +397,6 @@
       <a class="index-excerpt " href="/blog/%E3%80%8Ac%E4%B8%93%E5%AE%B6%E7%BC%96%E7%A8%8B%E3%80%8B%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0.html" target="_blank">
         <div>
           第一章 C：穿越时空的迷雾 这也是为什么C++语言令人失望的原因：它对C语言中存在的一些最基本的问题没有什么改进，而它对C语言最重要的扩展（类）却是建立在脆弱的C类型模型上。  C–K&amp;R C 与 ANSI C的区别1.10 安静的改变——无符号整数与有符号比较 123456789101112131415161718192021222324252627282930313233343
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-        
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/blog/%E5%86%85%E6%A0%B8%E7%89%88%E6%9C%AC%E5%88%87%E6%8D%A2%E8%AE%B0%E5%BD%95.html" target="_blank">
-          内核版本切换记录
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%86%85%E6%A0%B8%E7%89%88%E6%9C%AC%E5%88%87%E6%8D%A2%E8%AE%B0%E5%BD%95.html" target="_blank">
-        <div>
-          由于需要切换内核版本（4.19）并使用相应版本源代码编译内核模块，故在当前版本（5.10.3）下尝试编译内核，参考博客如何编译 Linux 内核下载源代码进行编译，但当前版本过高，复制当前版本的config文件后make总是会出现一系列奇怪的错误，这可能是有些内核选项只适用于当前版本，而低版本不适用，故高版本的配置文件是不可用的。 1cp /boot/config-$(uname -r) .
         </div>
       </a>
 
@@ -520,15 +524,15 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/%E5%9D%97%E8%AE%BE%E5%A4%87%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95.html" target="_blank">
-          块设备文件读取实验记录
+        <a href="/blog/%E5%A6%82%E4%BD%95%E5%90%8C%E6%97%B6%E6%89%A7%E8%A1%8CIDEA%E7%9A%84%E5%8D%95%E4%B8%AA%E4%BB%A3%E7%A0%81.html" target="_blank">
+          如何同时执行IDEA的单个代码
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%9D%97%E8%AE%BE%E5%A4%87%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95.html" target="_blank">
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%A6%82%E4%BD%95%E5%90%8C%E6%97%B6%E6%89%A7%E8%A1%8CIDEA%E7%9A%84%E5%8D%95%E4%B8%AA%E4%BB%A3%E7%A0%81.html" target="_blank">
         <div>
-          文件： 一个linux文件就是一个字节序列，所有的IO设备（例如网络，磁盘和终端）都被模型化为文件，而所有的的输入和输出都被当做相应文件的读和写来执行。这种将设备优雅地映射为文件的方式，允许linux内核引出一个简单，低级的应用接口，称为Unix I&#x2F;O，这使得所有的输入和输出都能以一种统计且一致的方式来执行。（选自csapp） 文件描述符：  文件描述符（file descri
+          在server client类的程序中，我们经常需要多次执行client端程序，但IDEA默认不能并行运行假设现在已经运行了server 和 client代码，如果想要再次运行client代码，则会碰到该提示即该文件不允许并行运行 解决方法：勾中allow parallel run选项 apply然后就可以同时运行了
         </div>
       </a>
 
@@ -546,15 +550,15 @@
     <article class="col-12 col-md-12 mx-auto index-info">
       <h2 class="index-header">
         
-        <a href="/blog/%E5%A6%82%E4%BD%95%E5%90%8C%E6%97%B6%E6%89%A7%E8%A1%8CIDEA%E7%9A%84%E5%8D%95%E4%B8%AA%E4%BB%A3%E7%A0%81.html" target="_blank">
-          如何同时执行IDEA的单个代码
+        <a href="/blog/%E5%9D%97%E8%AE%BE%E5%A4%87%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95.html" target="_blank">
+          块设备文件读取实验记录
         </a>
       </h2>
 
       
-      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%A6%82%E4%BD%95%E5%90%8C%E6%97%B6%E6%89%A7%E8%A1%8CIDEA%E7%9A%84%E5%8D%95%E4%B8%AA%E4%BB%A3%E7%A0%81.html" target="_blank">
+      <a class="index-excerpt index-excerpt__noimg" href="/blog/%E5%9D%97%E8%AE%BE%E5%A4%87%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95.html" target="_blank">
         <div>
-          在server client类的程序中，我们经常需要多次执行client端程序，但IDEA默认不能并行运行假设现在已经运行了server 和 client代码，如果想要再次运行client代码，则会碰到该提示即该文件不允许并行运行 解决方法：勾中allow parallel run选项 apply然后就可以同时运行了
+          文件： 一个linux文件就是一个字节序列，所有的IO设备（例如网络，磁盘和终端）都被模型化为文件，而所有的的输入和输出都被当做相应文件的读和写来执行。这种将设备优雅地映射为文件的方式，允许linux内核引出一个简单，低级的应用接口，称为Unix I&#x2F;O，这使得所有的输入和输出都能以一种统计且一致的方式来执行。（选自csapp） 文件描述符：  文件描述符（file descri
         </div>
       </a>
 
@@ -629,23 +633,6 @@
   
 
   
-    
-      <span id="leancloud-site-pv-container" style="display: none">
-        总访问量 
-        <span id="leancloud-site-pv"></span>
-         次
-      </span>
-    
-    
-      <span id="leancloud-site-uv-container" style="display: none">
-        总访客数 
-        <span id="leancloud-site-uv"></span>
-         人
-      </span>
-    
-    
-
-  
 </div>
 
   
@@ -700,8 +687,6 @@
 
 
 
-  <script defer src="/js/leancloud.js" ></script>
-
   <script  src="/js/local-search.js" ></script>
 
 
@@ -718,6 +703,14 @@
 
 
   
+
+
+  <script>
+    window.WALINE_STATS_CONFIG = {"serverURL":"https://120.55.3.137","lang":"zh-CN","sitePvPath":"/__site_pv__","pvFormat":"总访问量 {} 次","enableSitePv":true,"enablePageViews":true,"ignoreLocal":true};
+  </script>
+  <script defer src="/js/waline-stats.js"></script>
+
+
 
   <noscript>
     <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
